@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفعاليات الجامعية | SVU</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header text-center py-4 text-white" style="background-color: #004a99;">
+        <h1>دليل فعاليات طلابنا</h1>
+        <nav class="mt-2">
+            <a href="index.html" class="text-white mx-2 text-decoration-none">الرئيسية</a> |
+            <a href="events.html" class="text-white mx-2 text-decoration-none fw-bold">الفعاليات</a> |
+            <a href="about.html" class="text-white mx-2 text-decoration-none">عن الدليل</a> |
+            <a href="contact.html" class="text-white mx-2 text-decoration-none">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <div class="container py-5">
+        <h2 class="text-center mb-5 fw-bold" style="color: #004a99;">أحدث الفعاليات الجامعية</h2>
+
+        <div class="row g-3 mb-5 p-4 bg-light rounded shadow-sm border">
+            <div class="col-md-4">
+                <input type="text" class="form-control" placeholder="البحث عن فعالية...">
+            </div>
+            <div class="col-md-3">
+                <select class="form-select">
+                    <option selected>التصنيف (الكل)</option>
+                    <option>تقني / برمجة</option>
+                    <option>رسمي / مناسبات</option>
+                    <option>إرشادي / طلابي</option>
+                    <option>ندوات علمية</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <input type="date" class="form-control">
+            </div>
+            <div class="col-md-2">
+                <button class="btn btn-primary w-100">تصفية</button>
+            </div>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="event-card p-3 text-center border rounded shadow-sm h-100">
+                    <img src="images/svu2.jpeg" class="card-img-top rounded mb-3" alt="ICPC">
+                    <h5 class="fw-bold">المسابقة البرمجية ICPC</h5>
+                    <p class="text-muted small">تحدي الخوارزميات والبرمجة لطلاب الهندسة.</p>
+                    <a href="event.html?id=icpc" class="btn btn-primary rounded-pill w-100">عرض التفاصيل</a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="event-card p-3 text-center border rounded shadow-sm h-100">
+                    <img src="images/svu.jpeg" class="card-img-top rounded mb-3" alt="Graduation">
+                    <h5 class="fw-bold">حفل التخرج الدفعة 20</h5>
+                    <p class="text-muted small">الاحتفال السنوي بخريجي الجامعة الافتراضية.</p>
+                    <a href="event.html?id=grad" class="btn btn-primary rounded-pill w-100">عرض التفاصيل</a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="event-card p-3 text-center border rounded shadow-sm h-100">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500" class="card-img-top rounded mb-3" alt="Cyber Security">
+                    <h5 class="fw-bold">ندوة الأمن السيبراني</h5>
+                    <p class="text-muted small">ندوة حول حماية البيانات والأنظمة السحابية.</p>
+                    <a href="event.html?id=cyber" class="btn btn-primary rounded-pill w-100">عرض التفاصيل</a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="event-card p-3 text-center border rounded shadow-sm h-100">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=500" class="card-img-top rounded mb-3" alt="Orientation">
+                    <h5 class="fw-bold">يوم التوجيه الأكاديمي</h5>
+                    <p class="text-muted small">دليل الطلاب المستجدين للدراسة الافتراضية.</p>
+                    <a href="event.html?id=orientation" class="btn btn-primary rounded-pill w-100">عرض التفاصيل</a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="event-card p-3 text-center border rounded shadow-sm h-100">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=500" class="card-img-top rounded mb-3" alt="Expo">
+                    <h5 class="fw-bold">معرض المشاريع التطبيقية</h5>
+                    <p class="text-muted small">استعراض مشاريع التخرج وربطها بسوق العمل.</p>
+                    <a href="event.html?id=expo" class="btn btn-primary rounded-pill w-100">عرض التفاصيل</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="text-center py-4 mt-5 text-white" style="background-color: #002d5f;">
+        <p>© 2026 الجامعة الافتراضية السورية - كافة الحقوق محفوظة</p>
+    </footer>
+
+</body>
+
+</html>
